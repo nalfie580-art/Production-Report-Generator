@@ -1,0 +1,6 @@
+{
+  "name": "Production Report Generator",
+  "description": "Industrial dark-themed report generator and verifier for steel and rebar production mills.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
